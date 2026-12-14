@@ -10,5 +10,5 @@ Web Designer & Developer
 
 ## Links
 
-- Portfolio (https://rebeccaberry-portfolio.vercel.app/)
+- Portfolio https://rebeccaberry-portfolio.vercel.app/
 
