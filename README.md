@@ -6,7 +6,7 @@ Web Designer & Developer
 
 
 
-## Selected work
+
 
 ## Links
 
